@@ -1,5 +1,3 @@
-# Airbnb React Style Guide() {
-
 ## 목차
 
   1. [기본규칙](#기본규칙)
@@ -569,5 +567,3 @@
   > 왜? `isMounted` 은 [안티 패턴이고,][anti-pattern] ES6 클래스 문법에 적용할 수 없을 뿐더러, 공식적으로 사라지게 될 예정이다.
 
   [anti-pattern]: https://facebook.github.io/react/blog/2015/12/16/ismounted-antipattern.html
-
-# };
