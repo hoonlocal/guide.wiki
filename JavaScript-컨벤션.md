@@ -1,4 +1,4 @@
-# Airbnb JavaScript 스타일 가이드() {
+# Airbnb JavaScript Style Guide() {
 
 ## 목차
 
