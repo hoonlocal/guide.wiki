@@ -1,11 +1,5 @@
 # Airbnb JavaScript 스타일 가이드() {
 
-다른 스타일 가이드
-
-  - [React](https://github.com/airbnb/javascript/tree/master/react/)
-  - [CSS-in-JavaScript](css-in-javascript/)
-  - [CSS & Sass](https://github.com/airbnb/css)
-
 ## 목차
 
   1. [형 (Types)](#형-types)
