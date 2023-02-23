@@ -1,1 +1,1 @@
-Welcome to the project-guide wiki!
+The convention of JavaScript and React was referenced by Airbnb.
