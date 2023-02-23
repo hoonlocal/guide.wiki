@@ -1,5 +1,3 @@
-# Airbnb JavaScript Style Guide() {
-
 ## 목차
 
   1. [형 (Types)](#형-types)
@@ -3611,5 +3609,3 @@
     ```
 
 **[⬆ back to top](#목차)**
-
-# };
