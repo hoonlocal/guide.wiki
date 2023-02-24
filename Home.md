@@ -1,1 +1,3 @@
-The convention of JavaScript and React was referenced by Airbnb.
+```
+💡 The convention of JavaScript and React was referenced by Airbnb.
+```
