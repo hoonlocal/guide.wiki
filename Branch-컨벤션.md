@@ -17,7 +17,9 @@
 
 **3) feature branch**
 + `feature` - 새로운 기능 개발 및 버그 수정이 필요할 때마다 develop 브랜치로부터 분기
+  - ex) git checkout -b feature/login develop
   - 개발이 완료되면 develop 브랜치로 merge하여 다른 사람들과 공유
+  - 더 이상 필요하지 않은 feature 브랜치는 삭제
 + feature/front/기능요약
   - ex) `feature/front/login`, `feature/back/login-api`
 + feature/front/{issue-number}-기능요약
